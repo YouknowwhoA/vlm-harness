@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# personal notes, not part of the project
+INTERVIEW.md
+# per-turn camera frames (74 MB); logs and results are kept, GIFs are in docs/
+runs/**/*.png

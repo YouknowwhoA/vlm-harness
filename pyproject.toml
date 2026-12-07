@@ -1,0 +1,14 @@
+[project]
+name = "vlm-harness"
+version = "0.1.0"
+description = "A small hand-written VLM agent harness on a tabletop sim (learning exercise)."
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.17",   # Messages API client (used only by ClaudeAgent)
+    "pillow>=10",        # camera rendering
+]
+
+[tool.uv]
+# This folder is a set of scripts, not an installable package:
+# uv only creates .venv and installs the dependencies above.
+package = false

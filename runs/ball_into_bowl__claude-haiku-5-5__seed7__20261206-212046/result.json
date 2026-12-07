@@ -1,0 +1,48 @@
+{
+  "task": "ball_into_bowl",
+  "seed": 7,
+  "sim_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 30,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "The red ball was grasped after several attempts and dropped into the blue bowl; it now rests inside the bowl.",
+  "success": true,
+  "false_completion": false,
+  "outcome": {
+    "success": true,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      22.8,
+      -9.7,
+      3.0
+    ],
+    "container_xy": [
+      26.3,
+      -9.2
+    ],
+    "dist_target_to_container_cm": 3.5
+  },
+  "stats": {
+    "warnings": 0,
+    "no_tool_turns": 0,
+    "close_attempts": 5,
+    "empty_closes": 4,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0183,
+    "tokens": {
+      "input": 62,
+      "output": 8603,
+      "cache_read": 754372,
+      "cache_write": 50593
+    }
+  },
+  "wall_clock_s": 122.0,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

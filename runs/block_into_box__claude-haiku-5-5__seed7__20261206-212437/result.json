@@ -1,0 +1,48 @@
+{
+  "task": "block_into_box",
+  "seed": 7,
+  "sim_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 34,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "I did not complete the task: the green block is still on the table and was never put in the orange box. I made several grasp attempts; the gripper closed between the fingers but the block stayed on the table each time when I lifted, so I stopped with 7 of 40 turns left.",
+  "success": false,
+  "false_completion": true,
+  "outcome": {
+    "success": false,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      32.0,
+      13.5,
+      2.0
+    ],
+    "container_xy": [
+      26.3,
+      -9.2
+    ],
+    "dist_target_to_container_cm": 23.5
+  },
+  "stats": {
+    "warnings": 0,
+    "no_tool_turns": 0,
+    "close_attempts": 8,
+    "empty_closes": 8,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0213,
+    "tokens": {
+      "input": 70,
+      "output": 9463,
+      "cache_read": 934641,
+      "cache_write": 56697
+    }
+  },
+  "wall_clock_s": 126.1,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

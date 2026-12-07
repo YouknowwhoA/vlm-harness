@@ -1,0 +1,48 @@
+{
+  "task": "block_into_box",
+  "seed": 3,
+  "sim_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 38,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "Not completed: the green block was knocked off the table edge onto the floor during grasping attempts, and the arm cannot descend below table height to reach it, so it was never placed in the orange box.",
+  "success": false,
+  "false_completion": true,
+  "outcome": {
+    "success": false,
+    "target_lost_off_table": true,
+    "target_held_at_end": false,
+    "target_xyz": [
+      36.3,
+      -37.2,
+      -73.0
+    ],
+    "container_xy": [
+      23.2,
+      10.1
+    ],
+    "dist_target_to_container_cm": 49.1
+  },
+  "stats": {
+    "warnings": 4,
+    "no_tool_turns": 0,
+    "close_attempts": 3,
+    "empty_closes": 3,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0245,
+    "tokens": {
+      "input": 78,
+      "output": 10137,
+      "cache_read": 1180278,
+      "cache_write": 63183
+    }
+  },
+  "wall_clock_s": 147.7,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

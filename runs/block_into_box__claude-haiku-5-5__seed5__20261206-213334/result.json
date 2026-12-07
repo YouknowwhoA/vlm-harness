@@ -1,0 +1,49 @@
+{
+  "task": "block_into_box",
+  "seed": 5,
+  "sim_version": 2,
+  "feedback_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 12,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "The green block was grasped, moved over the orange box, lowered into it, and released; it now sits inside the box.",
+  "success": true,
+  "false_completion": false,
+  "outcome": {
+    "success": true,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      22.1,
+      0.0,
+      2.5
+    ],
+    "container_xy": [
+      25.6,
+      -1.1
+    ],
+    "dist_target_to_container_cm": 3.7
+  },
+  "stats": {
+    "warnings": 2,
+    "no_tool_turns": 0,
+    "close_attempts": 1,
+    "empty_closes": 0,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.005,
+    "tokens": {
+      "input": 26,
+      "output": 2837,
+      "cache_read": 119508,
+      "cache_write": 20394
+    }
+  },
+  "wall_clock_s": 40.1,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

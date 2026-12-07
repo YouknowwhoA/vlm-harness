@@ -1,0 +1,49 @@
+{
+  "task": "ball_into_bowl",
+  "seed": 4,
+  "sim_version": 2,
+  "feedback_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 37,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "I did not complete the task: the red ball is still on the table and was never placed in the blue bowl. Repeated grasp attempts failed; the gripper kept closing beside or behind the ball, and it slipped out on lift. The gripper is currently closed and empty, near the ball.",
+  "success": false,
+  "false_completion": true,
+  "outcome": {
+    "success": false,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      26.3,
+      -3.2,
+      2.5
+    ],
+    "container_xy": [
+      43.0,
+      16.5
+    ],
+    "dist_target_to_container_cm": 25.9
+  },
+  "stats": {
+    "warnings": 0,
+    "no_tool_turns": 0,
+    "close_attempts": 7,
+    "empty_closes": 7,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0248,
+    "tokens": {
+      "input": 76,
+      "output": 10816,
+      "cache_read": 1127143,
+      "cache_write": 62168
+    }
+  },
+  "wall_clock_s": 156.7,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

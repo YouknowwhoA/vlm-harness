@@ -1,0 +1,48 @@
+{
+  "task": "block_into_box",
+  "seed": 2,
+  "sim_version": 2,
+  "depth_tool": false,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-haiku-5-5",
+  "effort": "low",
+  "turns_used": 31,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "The green block was grasped from the table and placed inside the orange box, and the gripper is now open above it.",
+  "success": true,
+  "false_completion": false,
+  "outcome": {
+    "success": true,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      25.0,
+      -13.0,
+      2.5
+    ],
+    "container_xy": [
+      23.0,
+      -12.8
+    ],
+    "dist_target_to_container_cm": 2.0
+  },
+  "stats": {
+    "warnings": 1,
+    "no_tool_turns": 0,
+    "close_attempts": 5,
+    "empty_closes": 4,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0192,
+    "tokens": {
+      "input": 64,
+      "output": 8918,
+      "cache_read": 809769,
+      "cache_write": 52254
+    }
+  },
+  "wall_clock_s": 134.4,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

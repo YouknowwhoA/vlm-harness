@@ -1,0 +1,46 @@
+{
+  "task": "block_into_box",
+  "seed": 2,
+  "sim_version": 2,
+  "decision_maker": "real VLM via Anthropic API",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "turns_used": 11,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "The green block is now resting inside the orange box and the gripper has let go of it.",
+  "success": true,
+  "false_completion": false,
+  "outcome": {
+    "success": true,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      22.0,
+      -12.0,
+      2.5
+    ],
+    "container_xy": [
+      23.0,
+      -12.8
+    ],
+    "dist_target_to_container_cm": 1.3
+  },
+  "stats": {
+    "warnings": 1,
+    "no_tool_turns": 0,
+    "close_attempts": 1,
+    "empty_closes": 0,
+    "hires_requests": 0,
+    "cost_usd": 0.1289,
+    "tokens": {
+      "input": 24,
+      "output": 1165,
+      "cache_read": 93686,
+      "cache_write": 17353
+    }
+  },
+  "wall_clock_s": 36.9,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}

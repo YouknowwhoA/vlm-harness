@@ -1,0 +1,48 @@
+{
+  "task": "block_into_box",
+  "seed": 7,
+  "sim_version": 2,
+  "depth_tool": false,
+  "decision_maker": "scripted oracle (reads ground truth; harness test only, not a model)",
+  "model": null,
+  "effort": null,
+  "turns_used": 8,
+  "max_turns": 40,
+  "end_reason": "model_declared_done",
+  "declared_done": true,
+  "done_summary": "The object is in the container.",
+  "success": true,
+  "false_completion": false,
+  "outcome": {
+    "success": true,
+    "target_lost_off_table": false,
+    "target_held_at_end": false,
+    "target_xyz": [
+      26.3,
+      -9.2,
+      2.5
+    ],
+    "container_xy": [
+      26.3,
+      -9.2
+    ],
+    "dist_target_to_container_cm": 0.0
+  },
+  "stats": {
+    "warnings": 0,
+    "no_tool_turns": 0,
+    "close_attempts": 1,
+    "empty_closes": 0,
+    "hires_requests": 0,
+    "depth_requests": 0,
+    "cost_usd": 0.0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": 0
+    }
+  },
+  "wall_clock_s": 0.1,
+  "note": "success is scored from simulator ground truth after the episode; the model never received a success signal."
+}
